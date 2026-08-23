@@ -213,13 +213,13 @@ timing with few parameters. Its outputs can be called biologically plausible
 spike behaviour in the limited sense that sufficient input produces separated
 threshold events with reset and an absolute refractory period.
 
-It does **not** include voltage-gated ion channels, action-potential shape,
+It does not include voltage-gated ion channels, action-potential shape,
 spatial dendrites, synaptic conductances, adaptation, stochastic channel noise,
 or the diversity of real neurons. The reset is a modelling rule rather than a
 simulated repolarisation mechanism. Parameters are reasonable for a simplified
 demonstration, but they are not fitted to a particular cortical cell or dataset.
 
-These boundaries matter: this project demonstrates numerical translation of a
+This project demonstrates numerical translation of a
 first-order membrane equation and defensible timestep selection, not detailed
 cortical physiology or a biophysical Hodgkin-Huxley-type neuron.
 
