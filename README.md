@@ -5,10 +5,6 @@ neuron in Python. I built it to understand how a continuous membrane-potential
 equation becomes an executable numerical model, and how the timestep affects
 both spike measurements and runtime.
 
-The project deliberately stays focused: NumPy handles arrays, matplotlib makes
-the figures, and pytest checks the model's important behaviour. It is a useful
-model of threshold-driven spike *events*, but it is not a detailed model of a
-biological action potential.
 
 ## What is a LIF neuron?
 
